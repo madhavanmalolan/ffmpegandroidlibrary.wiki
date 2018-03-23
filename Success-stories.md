@@ -1,5 +1,5 @@
 # Success stories 
-Many projects have been using FFMPEGAndroidLibrary cutting a lot of time on building and debugging.
+[Many projects](https://bintray.com/madhavanmalolan/android/ffmpegandroidlibrary#statistics) have been using FFMPEGAndroidLibrary cutting a lot of time on building and debugging.
 If you have used FFMPEGAndroidLibrary in your project, please let the community know about how it helped you :smiley: 
 
 **Note** Add your success story by editing this wiki and adding your story at the end of this list.
